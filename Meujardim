@@ -1,0 +1,290 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Meu Jardim — Jardinagem, Fertilizantes & Paisagismo</title>
+  <meta name="description" content="Meu Jardim — Loja e serviços de jardinagem, fertilizantes, plantas ornamentais, ferramentas e paisagismo para residências e condomínios." />
+  <meta name="keywords" content="jardinagem, paisagismo, fertilizantes, plantas ornamentais, manutenção, jardim" />
+  <link rel="icon" href="/mnt/data/0a12cdbf4b9dd5d19cdc1971b5d2bdd0.jpg" />
+  <style>
+    /* --- Reset e base --- */
+    :root{
+      --green:#12723e; --muted:#6b7280; --bg:#f7faf7; --card:#ffffff;
+      font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+    }
+    *{box-sizing:border-box;margin:0;padding:0}
+    body{background:var(--bg);color:#0b1220;line-height:1.45}
+    a{color:var(--green);text-decoration:none}
+    img{max-width:100%;display:block}
+
+    /* --- Container --- */
+    .wrap{max-width:1100px;margin:28px auto;padding:20px}
+
+    /* --- Header --- */
+    header{background:#fff;border-radius:10px;padding:12px 18px;display:flex;align-items:center;justify-content:space-between;box-shadow:0 6px 18px rgba(15,23,42,0.06)}
+    .brand{display:flex;gap:12px;align-items:center}
+    .brand img{width:56px;height:56px;object-fit:cover;border-radius:8px}
+    .brand h1{font-size:1.1rem;margin-bottom:2px}
+    nav{display:flex;gap:14px;align-items:center}
+    .cta{background:var(--green);color:#fff;padding:8px 12px;border-radius:8px;font-weight:600}
+
+    /* --- Hero --- */
+    .hero{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;margin-top:22px}
+    .hero h2{font-size:2rem;margin-bottom:10px}
+    .hero p{color:var(--muted);margin-bottom:14px}
+    .hero .hero-img{border-radius:12px;overflow:hidden;box-shadow:0 8px 30px rgba(15,23,42,0.06)}
+
+    /* --- Sections --- */
+    section{margin-top:26px}
+    h3{font-size:1.25rem;margin-bottom:8px}
+    .muted{color:var(--muted);font-size:0.95rem}
+
+    /* --- Grid produtos --- */
+    .grid{display:grid;gap:16px}
+    .grid.cols-4{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+    .card{background:var(--card);padding:12px;border-radius:10px;box-shadow:0 6px 18px rgba(15,23,42,0.04)}
+    .price{color:var(--green);font-weight:700;margin-top:8px}
+
+    /* --- Portfolio --- */
+    .portfolio-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px}
+
+    /* --- Videos --- */
+    .video-wrap{aspect-ratio:16/9;background:#000;border-radius:8px;overflow:hidden}
+
+    /* --- Contact --- */
+    .contact{display:grid;grid-template-columns:1fr 320px;gap:18px}
+    form input, form textarea{width:100%;padding:10px;border-radius:8px;border:1px solid #e5e7eb}
+    form button{background:var(--green);color:#fff;padding:10px 14px;border-radius:8px;border:0;cursor:pointer}
+
+    /* --- Cart flutuante --- */
+    .cart{position:fixed;right:18px;bottom:18px;background:#fff;padding:12px;border-radius:12px;box-shadow:0 10px 30px rgba(2,6,23,0.12);width:300px;max-height:60vh;overflow:auto}
+    .cart .item{display:flex;justify-content:space-between;padding:8px 0;border-bottom:1px dashed #eef0ee}
+    .cart .total{font-weight:700;margin-top:10px}
+
+    /* --- Footer --- */
+    footer{margin-top:32px;padding:18px;border-radius:10px;background:#fff;box-shadow:0 6px 18px rgba(15,23,42,0.04);font-size:0.95rem;color:var(--muted)}
+
+    /* --- Responsivo --- */
+    @media (max-width:860px){
+      .hero{grid-template-columns:1fr}
+      .contact{grid-template-columns:1fr}
+      header{flex-direction:column;gap:10px;align-items:flex-start}
+      .wrap{padding:14px}
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div class="brand">
+        <!-- LOGO: caminho local já fornecido -->
+        <img src="/mnt/data/0a12cdbf4b9dd5d19cdc1971b5d2bdd0.jpg" alt="Meu Jardim logo">
+        <div>
+          <h1>MeuJardim.art.br</h1>
+          <div class="muted">Jardinagem • Fertilizantes • Paisagismo</div>
+        </div>
+      </div>
+
+      <nav>
+        <a href="#loja">Loja</a>
+        <a href="#portfolio">Portfolio</a>
+        <a href="#videos">Vídeos</a>
+        <a href="#contato">Contato</a>
+        <a class="cta" href="#loja">Comprar</a>
+      </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div>
+        <h2>Transformamos ambientes com paisagismo de alto padrão</h2>
+        <p class="muted">Fertilizantes, plantas ornamentais, materiais e ferramentas — além de projetos e manutenção para residências e condomínios.</p>
+        <p>
+          <a class="cta" href="#loja">Ver produtos</a>
+          <a style="margin-left:10px;color:var(--muted)" href="#contato">Pedir orçamento</a>
+        </p>
+      </div>
+      <div class="hero-img card">
+        <img src="https://via.placeholder.com/900x560?text=Jardim+de+alto+padrao" alt="Jardim de alto padrão">
+      </div>
+    </section>
+
+    <!-- LOJA -->
+    <section id="loja">
+      <h3>Loja — Produtos em destaque</h3>
+      <p class="muted">Compre online ou solicite retirada/entrega. Integrações de pagamento podem ser adicionadas depois.</p>
+
+      <div class="grid cols-4" id="productGrid" style="margin-top:12px">
+        <!-- produtos inseridos via JS -->
+      </div>
+    </section>
+
+    <!-- PORTFOLIO -->
+    <section id="portfolio">
+      <h3>Portfolio — Paisagismo</h3>
+      <p class="muted">Projetos recentes em residências e condomínios.</p>
+      <div class="portfolio-grid" style="margin-top:12px">
+        <div class="card"><img src="https://via.placeholder.com/800x500?text=Residencia+A" alt=""><div style="padding:10px"><strong>Residência A</strong><div class="muted">Paisagismo completo</div></div></div>
+        <div class="card"><img src="https://via.placeholder.com/800x500?text=Condominio+B" alt=""><div style="padding:10px"><strong>Condomínio B</strong><div class="muted">Jardins verticais</div></div></div>
+        <div class="card"><img src="https://via.placeholder.com/800x500?text=Cobertura+C" alt=""><div style="padding:10px"><strong>Cobertura C</strong><div class="muted">Terraço verde</div></div></div>
+      </div>
+    </section>
+
+    <!-- VIDEOS -->
+    <section id="videos">
+      <h3>Vídeos — Nosso dia a dia</h3>
+      <p class="muted">Demonstrações, dicas rápidas e transformações.</p>
+      <div style="margin-top:12px;display:grid;grid-template-columns:1fr;gap:12px">
+        <div class="card">
+          <div class="video-wrap">
+            <!-- Substitua o embed pelo seu vídeo do YouTube -->
+            <iframe width="100%" height="100%" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="vídeo" frameborder="0" allowfullscreen style="display:block"></iframe>
+          </div>
+          <div style="padding:10px"><strong>Instalação: passo a passo</strong><div class="muted">Assista a transformação completa</div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section id="contato">
+      <h3>Contato & Orçamentos</h3>
+      <p class="muted">Atendimento para Curitiba e região — também fazemos projetos para outras cidades mediante orçamento.</p>
+
+      <div class="contact" style="margin-top:12px">
+        <form id="contactForm" class="card">
+          <input id="nome" placeholder="Nome / Empresa" required />
+          <input id="email" type="email" placeholder="E-mail" required />
+          <input id="whatsapp" placeholder="Telefone / WhatsApp" />
+          <textarea id="mensagem" rows="5" placeholder="Descreva seu projeto" required></textarea>
+          <div style="display:flex;gap:8px">
+            <button type="submit">Enviar</button>
+            <button type="button" onclick="window.location.href='tel:+5541989043066'">Ligar</button>
+          </div>
+          <small class="muted" style="display:block;margin-top:8px">Ex.: WhatsApp: (41) 98904-3066</small>
+        </form>
+
+        <aside class="card" style="padding:14px">
+          <strong>Horário</strong>
+          <div class="muted" style="margin-top:6px">Seg - Sab: 8:00 — 18:00</div>
+          <div style="margin-top:12px"><strong>Atendimento rápido</strong><div class="muted">WhatsApp: (41) 98904-3066</div></div>
+          <div style="margin-top:12px"><strong>Endereço</strong><div class="muted">Rua das Camélias 8, Casa 1 — São Dimas, Colombo - PR</div></div>
+        </aside>
+      </div>
+    </section>
+
+    <footer>
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap">
+        <div>
+          <strong>Meu Jardim</strong>
+          <div class="muted">© <span id="year"></span> MeuJardim.art.br — Todos os direitos reservados.</div>
+        </div>
+        <div class="muted">Atendimento via WhatsApp • Projetos de alto padrão</div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- CART -->
+  <div class="cart" id="cartBox" aria-live="polite">
+    <strong>Carrinho</strong>
+    <div id="cartItems" style="margin-top:10px" class="muted">Seu carrinho está vazio.</div>
+    <div id="cartTotal" class="total"></div>
+    <div style="margin-top:10px">
+      <button id="checkoutBtn" style="width:100%;padding:10px;border-radius:8px;background:var(--green);color:#fff;border:0;display:none">Finalizar compra</button>
+    </div>
+  </div>
+
+  <script>
+    // --- Dados iniciais (substitua / integre a um CMS se quiser) ---
+    const products = [
+      { id:1, name:'Fertilizante Orgânico 5kg', price:79.9, img:'https://via.placeholder.com/400x300?text=Fertilizante'},
+      { id:2, name:'Planta Ornamentale - Samambaia', price:49.5, img:'https://via.placeholder.com/400x300?text=Samambaia'},
+      { id:3, name:'Kit Ferramentas Jardim', price:129.0, img:'https://via.placeholder.com/400x300?text=Ferramentas'},
+      { id:4, name:'Terra Vegetal Premium 20L', price:39.0, img:'https://via.placeholder.com/400x300?text=Terra+Vegetal'}
+    ];
+
+    // --- Monta grid de produtos ---
+    const prodGrid = document.getElementById('productGrid');
+    products.forEach(p=>{
+      const el = document.createElement('div');
+      el.className='card';
+      el.innerHTML = `
+        <img src="${p.img}" alt="${p.name}">
+        <div style="padding-top:8px"><strong>${p.name}</strong><div class="price">R$ ${p.price.toFixed(2)}</div></div>
+        <div style="margin-top:10px;display:flex;gap:8px">
+          <button onclick="addToCart(${p.id})" style="flex:1;padding:8px;border-radius:8px;background:var(--green);color:#fff;border:0">Adicionar</button>
+          <button onclick="viewProduct(${p.id})" style="padding:8px;border-radius:8px;border:1px solid #e5e7eb;background:#fff">Ver</button>
+        </div>
+      `;
+      prodGrid.appendChild(el);
+    });
+
+    // --- Carrinho simples (localStorage) ---
+    let cart = JSON.parse(localStorage.getItem('meujardim_cart') || '[]');
+
+    function saveCart(){ localStorage.setItem('meujardim_cart', JSON.stringify(cart)); renderCart(); }
+    function addToCart(id){
+      const p = products.find(x=>x.id===id);
+      cart.push(p);
+      saveCart();
+      alert(p.name + ' adicionado ao carrinho');
+    }
+    function removeFromCart(index){
+      cart.splice(index,1);
+      saveCart();
+    }
+
+    function renderCart(){
+      const container = document.getElementById('cartItems');
+      const totalEl = document.getElementById('cartTotal');
+      const checkoutBtn = document.getElementById('checkoutBtn');
+      if(cart.length===0){
+        container.innerHTML = 'Seu carrinho está vazio.';
+        totalEl.textContent = '';
+        checkoutBtn.style.display = 'none';
+        return;
+      }
+      container.innerHTML = '';
+      let total = 0;
+      cart.forEach((item, i)=>{
+        const div = document.createElement('div');
+        div.className = 'item';
+        div.innerHTML = `<div><div style="font-weight:600">${item.name}</div><div class="muted">R$ ${item.price.toFixed(2)}</div></div>
+                         <div><a href="#" onclick="removeFromCart(${i}); return false;" style="color:#d32f2f">Remover</a></div>`;
+        container.appendChild(div);
+        total += item.price;
+      });
+      totalEl.textContent = 'Total: R$ ' + total.toFixed(2);
+      checkoutBtn.style.display = 'block';
+      checkoutBtn.onclick = ()=> {
+        // exemplo: redirecionar para WhatsApp com pedido (pode substituir por checkout real)
+        const text = encodeURIComponent('Olá, gostaria de finalizar a compra: ' + cart.map(x=>x.name).join(', ') + ' — Total: R$ '+total.toFixed(2));
+        window.open('https://wa.me/5541989043066?text=' + text, '_blank');
+      };
+    }
+    renderCart();
+
+    // --- Visualizar produto (simples) ---
+    function viewProduct(id){
+      const p = products.find(x=>x.id===id);
+      alert(p.name + '\\nPreço: R$ ' + p.price.toFixed(2));
+    }
+
+    // --- Formulário contato (envia por mailto como fallback) ---
+    document.getElementById('contactForm').addEventListener('submit', function(e){
+      e.preventDefault();
+      const nome = document.getElementById('nome').value.trim();
+      const email = document.getElementById('email').value.trim();
+      const whatsapp = document.getElementById('whatsapp').value.trim();
+      const msg = document.getElementById('mensagem').value.trim();
+      // Monta e-mail (substituir email@seuDominio.com)
+      const subject = encodeURIComponent('Orçamento - ' + nome);
+      const body = encodeURIComponent('Nome: ' + nome + '\\nEmail: ' + email + '\\nWhatsApp: ' + whatsapp + '\\n\\n' + msg);
+      window.location.href = 'mailto:contato@meujardim.art.br?subject='+subject+'&body='+body;
+    });
+
+    // --- Ajustes ---
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
